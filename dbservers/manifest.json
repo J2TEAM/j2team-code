@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-21T11:16:05.892Z",
+  "generatedAt": "2026-11-30T16:45:18.056Z",
   "engines": {
     "postgresql": {
       "defaultVersion": "18.7",
@@ -180,7 +180,7 @@
           "major": 9,
           "platforms": {
             "darwin-arm64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-9.7/mysql-9.7.4-macos15-arm64.tar.gz",
+              "url": "https://cdn.mysql.com/archives/mysql-9.7/mysql-9.7.4-macos15-arm64.tar.gz",
               "sha256": "abf378ff27753325c908d687a3060f025c58b6530eda53ff4a0c6fc5ff3d7716",
               "sizeBytes": 174454473,
               "format": "tar.gz",
@@ -190,7 +190,7 @@
               "license": "GPL-2.0-only"
             },
             "darwin-x64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-9.7/mysql-9.7.4-macos15-x86_64.tar.gz",
+              "url": "https://cdn.mysql.com/archives/mysql-9.7/mysql-9.7.4-macos15-x86_64.tar.gz",
               "sha256": "4d5e110fe4e8fc87d6a4c30355096914be2606687cb5818a353190764302c26a",
               "sizeBytes": 181509239,
               "format": "tar.gz",
@@ -200,7 +200,7 @@
               "license": "GPL-2.0-only"
             },
             "win32-x64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-9.7/mysql-9.7.4-winx64.zip",
+              "url": "https://cdn.mysql.com/archives/mysql-9.7/mysql-9.7.4-winx64.zip",
               "sha256": "641bdaf01004927194c561b956f14f915a3166c9b0f9b1b5464ae63152bf4b96",
               "sizeBytes": 344052123,
               "format": "zip",
@@ -215,7 +215,7 @@
           "major": 8,
           "platforms": {
             "darwin-arm64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13-macos15-arm64.tar.gz",
+              "url": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.13-macos15-arm64.tar.gz",
               "sha256": "f324f8950e24d4147470bbc6a6ef0b90ef93b91d3fc74154b3d2ba085b44912a",
               "sizeBytes": 165362783,
               "format": "tar.gz",
@@ -225,7 +225,7 @@
               "license": "GPL-2.0-only"
             },
             "win32-x64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13-winx64.zip",
+              "url": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.13-winx64.zip",
               "sha256": "e9cd98b1d23f122987b1afca26ad942efec5891481103d48ae3cde237fa3ea54",
               "sizeBytes": 281154912,
               "format": "zip",
@@ -292,13 +292,13 @@
       "defaultVersion": "9.0.8",
       "versions": [
         {
-          "version": "9.2.0",
+          "version": "9.2.1",
           "major": 9,
           "platforms": {
             "darwin-arm64": {
-              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.0/valkey-9.2.0-darwin-arm64.tar.gz",
-              "sha256": "e30d763d8633eaf0c956dc28ec3f7c19db2c62d5314c1485d8dd2ae22dde2363",
-              "sizeBytes": 1903958,
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.1/valkey-9.2.1-darwin-arm64.tar.gz",
+              "sha256": "e53563b9c2be0e8f0a4f57c920707b714e6eb238fef7411a5c9ac26cdb39121a",
+              "sizeBytes": 1904233,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
@@ -306,13 +306,22 @@
               "license": "BSD-3-Clause"
             },
             "darwin-x64": {
-              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.0/valkey-9.2.0-darwin-x64.tar.gz",
-              "sha256": "ae4eac3e7d451b52f5a0ac7ed0dc10390997d2c18e0c51ae578a25c55b24f80a",
-              "sizeBytes": 2120955,
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.1/valkey-9.2.1-darwin-x64.tar.gz",
+              "sha256": "f3f08a77c43928fd6285d2eeefac87128592cf1968e8804d87f47b67a79956fa",
+              "sizeBytes": 2121582,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
               "minOsVersion": "11.0",
+              "license": "BSD-3-Clause"
+            },
+            "win32-x64": {
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.1/valkey-9.2.1-win32-x64.tar.gz",
+              "sha256": "9479d0ec35ef775b11b93f56a59eff68bb53f8c2c51cbaad99111ec45b4fc5e6",
+              "sizeBytes": 7919254,
+              "format": "tar.gz",
+              "stripComponents": 1,
+              "binDir": "bin",
               "license": "BSD-3-Clause"
             }
           }
