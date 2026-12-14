@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-21T11:16:05.892Z",
+  "generatedAt": "2026-12-14T22:14:39.377Z",
   "engines": {
     "postgresql": {
       "defaultVersion": "18.7",
@@ -180,7 +180,7 @@
           "major": 9,
           "platforms": {
             "darwin-arm64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-9.7/mysql-9.7.4-macos15-arm64.tar.gz",
+              "url": "https://cdn.mysql.com/archives/mysql-9.7/mysql-9.7.4-macos15-arm64.tar.gz",
               "sha256": "abf378ff27753325c908d687a3060f025c58b6530eda53ff4a0c6fc5ff3d7716",
               "sizeBytes": 174454473,
               "format": "tar.gz",
@@ -190,7 +190,7 @@
               "license": "GPL-2.0-only"
             },
             "darwin-x64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-9.7/mysql-9.7.4-macos15-x86_64.tar.gz",
+              "url": "https://cdn.mysql.com/archives/mysql-9.7/mysql-9.7.4-macos15-x86_64.tar.gz",
               "sha256": "4d5e110fe4e8fc87d6a4c30355096914be2606687cb5818a353190764302c26a",
               "sizeBytes": 181509239,
               "format": "tar.gz",
@@ -200,7 +200,7 @@
               "license": "GPL-2.0-only"
             },
             "win32-x64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-9.7/mysql-9.7.4-winx64.zip",
+              "url": "https://cdn.mysql.com/archives/mysql-9.7/mysql-9.7.4-winx64.zip",
               "sha256": "641bdaf01004927194c561b956f14f915a3166c9b0f9b1b5464ae63152bf4b96",
               "sizeBytes": 344052123,
               "format": "zip",
@@ -215,7 +215,7 @@
           "major": 8,
           "platforms": {
             "darwin-arm64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13-macos15-arm64.tar.gz",
+              "url": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.13-macos15-arm64.tar.gz",
               "sha256": "f324f8950e24d4147470bbc6a6ef0b90ef93b91d3fc74154b3d2ba085b44912a",
               "sizeBytes": 165362783,
               "format": "tar.gz",
@@ -225,7 +225,7 @@
               "license": "GPL-2.0-only"
             },
             "win32-x64": {
-              "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13-winx64.zip",
+              "url": "https://cdn.mysql.com/archives/mysql-8.4/mysql-8.4.13-winx64.zip",
               "sha256": "e9cd98b1d23f122987b1afca26ad942efec5891481103d48ae3cde237fa3ea54",
               "sizeBytes": 281154912,
               "format": "zip",
@@ -289,16 +289,16 @@
       ]
     },
     "valkey": {
-      "defaultVersion": "9.0.8",
+      "defaultVersion": "9.0.9",
       "versions": [
         {
-          "version": "9.2.0",
+          "version": "9.2.1",
           "major": 9,
           "platforms": {
             "darwin-arm64": {
-              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.0/valkey-9.2.0-darwin-arm64.tar.gz",
-              "sha256": "e30d763d8633eaf0c956dc28ec3f7c19db2c62d5314c1485d8dd2ae22dde2363",
-              "sizeBytes": 1903958,
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.1/valkey-9.2.1-darwin-arm64.tar.gz",
+              "sha256": "e53563b9c2be0e8f0a4f57c920707b714e6eb238fef7411a5c9ac26cdb39121a",
+              "sizeBytes": 1904233,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
@@ -306,35 +306,9 @@
               "license": "BSD-3-Clause"
             },
             "darwin-x64": {
-              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.0/valkey-9.2.0-darwin-x64.tar.gz",
-              "sha256": "ae4eac3e7d451b52f5a0ac7ed0dc10390997d2c18e0c51ae578a25c55b24f80a",
-              "sizeBytes": 2120955,
-              "format": "tar.gz",
-              "stripComponents": 1,
-              "binDir": "bin",
-              "minOsVersion": "11.0",
-              "license": "BSD-3-Clause"
-            }
-          }
-        },
-        {
-          "version": "9.0.8",
-          "major": 9,
-          "platforms": {
-            "darwin-arm64": {
-              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.0.8/valkey-9.0.8-darwin-arm64.tar.gz",
-              "sha256": "81f1cdd6b4717357a8f5d9981f30bd19c5369326825ffe235ebac714a94fa474",
-              "sizeBytes": 1232422,
-              "format": "tar.gz",
-              "stripComponents": 1,
-              "binDir": "bin",
-              "minOsVersion": "11.0",
-              "license": "BSD-3-Clause"
-            },
-            "darwin-x64": {
-              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.0.8/valkey-9.0.8-darwin-x64.tar.gz",
-              "sha256": "cde8cc9e98a47ffa33ec88da2973ceeed907a97c17bc2d04ff1a56cb414fe363",
-              "sizeBytes": 1344427,
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.1/valkey-9.2.1-darwin-x64.tar.gz",
+              "sha256": "f3f08a77c43928fd6285d2eeefac87128592cf1968e8804d87f47b67a79956fa",
+              "sizeBytes": 2121582,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
@@ -342,9 +316,44 @@
               "license": "BSD-3-Clause"
             },
             "win32-x64": {
-              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.0.8/valkey-9.0.8-win32-x64.tar.gz",
-              "sha256": "840f0c3a8f2d9c53b0070ec511f3b4b9731cb8ace6a18d195a93c1dd6c2ccab0",
-              "sizeBytes": 6540467,
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.2.1/valkey-9.2.1-win32-x64.tar.gz",
+              "sha256": "9479d0ec35ef775b11b93f56a59eff68bb53f8c2c51cbaad99111ec45b4fc5e6",
+              "sizeBytes": 7919254,
+              "format": "tar.gz",
+              "stripComponents": 1,
+              "binDir": "bin",
+              "license": "BSD-3-Clause"
+            }
+          }
+        },
+        {
+          "version": "9.0.9",
+          "major": 9,
+          "platforms": {
+            "darwin-arm64": {
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.0.9/valkey-9.0.9-darwin-arm64.tar.gz",
+              "sha256": "090401fd72fa5d4b9a365c39fe19b0310a0642813c106ab5b126bb3e09015bbd",
+              "sizeBytes": 1238739,
+              "format": "tar.gz",
+              "stripComponents": 1,
+              "binDir": "bin",
+              "minOsVersion": "11.0",
+              "license": "BSD-3-Clause"
+            },
+            "darwin-x64": {
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.0.9/valkey-9.0.9-darwin-x64.tar.gz",
+              "sha256": "ceb9128811e002cfbac12f4aba54a09955a3a6053f9b3076dd5824f13f0b65c0",
+              "sizeBytes": 1350581,
+              "format": "tar.gz",
+              "stripComponents": 1,
+              "binDir": "bin",
+              "minOsVersion": "11.0",
+              "license": "BSD-3-Clause"
+            },
+            "win32-x64": {
+              "url": "https://github.com/J2TEAM/j2team-code/releases/download/valkey-9.0.9/valkey-9.0.9-win32-x64.tar.gz",
+              "sha256": "de124167816a9a53c74e368b0a23b5398dcd57fb6a15d10b4054741d9be1e6b6",
+              "sizeBytes": 6564877,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
@@ -390,34 +399,34 @@
       ]
     },
     "mongodb": {
-      "defaultVersion": "8.0.38",
+      "defaultVersion": "8.0.40",
       "versions": [
         {
-          "version": "8.0.38",
+          "version": "8.0.40",
           "major": 8,
           "platforms": {
             "darwin-arm64": {
-              "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.38.tgz",
-              "sha256": "5c372533187a7789b6b2f4d7856f0651557dfbed572dbe5f4c23f43578fc74df",
-              "sizeBytes": 81861720,
+              "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-8.0.40.tgz",
+              "sha256": "fce61aed3543cbd0cf1578130742b2df21d384bc7ceae3a310f2109c716bf015",
+              "sizeBytes": 81918725,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
               "license": "SSPL-1.0"
             },
             "darwin-x64": {
-              "url": "https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-8.0.38.tgz",
-              "sha256": "2ae70efb0aaa182477a96f5dc9062ec03d048cf98528d87c20328219020c14c1",
-              "sizeBytes": 88730304,
+              "url": "https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-8.0.40.tgz",
+              "sha256": "bb835285f84ad9e477c2272e8a33a0772941739a9174f02717047f9f8ea1060b",
+              "sizeBytes": 88814918,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
               "license": "SSPL-1.0"
             },
             "win32-x64": {
-              "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.38.zip",
-              "sha256": "85147ae32f9bb9a2e5a0a3875b0ffcc4423ab7a49bc4f75cb4bbc9811883d3de",
-              "sizeBytes": 809171598,
+              "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-8.0.40.zip",
+              "sha256": "24f564e8287ffde78bf7504452ca077f81e3f9f80412fac52b278691da9b2720",
+              "sizeBytes": 810141519,
               "format": "zip",
               "stripComponents": 1,
               "binDir": "bin",
@@ -426,31 +435,31 @@
           }
         },
         {
-          "version": "7.0.48",
+          "version": "7.0.50",
           "major": 7,
           "platforms": {
             "darwin-arm64": {
-              "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-7.0.48.tgz",
-              "sha256": "e276808c384259de99c39163147d8814f2b42e39ee1283cada29a8753fc3eb04",
-              "sizeBytes": 70804877,
+              "url": "https://fastdl.mongodb.org/osx/mongodb-macos-arm64-7.0.50.tgz",
+              "sha256": "1f1b71e1d8b288de8d854ca38f7a176d1d024dfb1fffe2015e11857232599097",
+              "sizeBytes": 73871693,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
               "license": "SSPL-1.0"
             },
             "darwin-x64": {
-              "url": "https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-7.0.48.tgz",
-              "sha256": "990d743ac6c405e0a2713bd5ffc01966b3349a910dbf0ced05eb37484c40e54f",
-              "sizeBytes": 76362466,
+              "url": "https://fastdl.mongodb.org/osx/mongodb-macos-x86_64-7.0.50.tgz",
+              "sha256": "af1eaf8756bff55d56c1b9a3436d3ca8a6065ecc33ad47c9f8d4efddd46a485a",
+              "sizeBytes": 76402759,
               "format": "tar.gz",
               "stripComponents": 1,
               "binDir": "bin",
               "license": "SSPL-1.0"
             },
             "win32-x64": {
-              "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-7.0.48.zip",
-              "sha256": "7f2e23e8bdd794fc89179d3e683726e75949020b3e690727a2faf1859df773ac",
-              "sizeBytes": 636894850,
+              "url": "https://fastdl.mongodb.org/windows/mongodb-windows-x86_64-7.0.50.zip",
+              "sha256": "7f38e36c17d83b3cdb41298c559c6cff5175ca2e984d3a6618ba4ff0262e9868",
+              "sizeBytes": 639190593,
               "format": "zip",
               "stripComponents": 1,
               "binDir": "bin",
